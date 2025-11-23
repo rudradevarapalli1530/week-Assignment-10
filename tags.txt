@@ -1,0 +1,19 @@
+Website: Amazon (https://www.amazon.in/s?k=laptops)
+
+Tags / Classes / XPaths Used:
+
+Product card:
+XPath: //div[@data-component-type='s-search-result']
+
+Product Title:
+XPath: .//span[@class='a-size-medium a-color-base a-text-normal']
+
+Price:
+XPath: .//span[@class='a-price-whole']
+
+Rating:
+XPath: .//span[@class='a-icon-alt']
+
+Product Link:
+Tag: a
+Attribute: href
